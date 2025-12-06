@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "데이터 분석 프로젝트",
+    "description": "공공 데이터를 활용한 인사이트 분석 및 시각화 프로젝트입니다. Python과 데이터 분석 라이브러리를 사용하여 의미 있는 패턴을 발견했습니다.",
+    "technologies": ["Python", "Pandas", "Matplotlib", "Data Analysis"],
+    "link": "https://github.com/yourusername/data-analysis-project"
+  },
+  {
+    "id": 2,
+    "title": "AI 모델 개발 프로젝트",
+    "description": "머신러닝을 활용한 예측 모델 개발 프로젝트입니다. 데이터 전처리부터 모델 학습, 평가까지 전체 파이프라인을 구현했습니다.",
+    "technologies": ["Python", "Scikit-learn", "TensorFlow", "Machine Learning"],
+    "link": "https://github.com/yourusername/ai-model-project"
+  }
+]
+
